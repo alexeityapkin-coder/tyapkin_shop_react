@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Товары — ТяпкинShop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="products">
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#5aa0ff"/>
+        <stop offset="1" stop-color="#8b5cf6"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header>
+    <div class="w nav">
+      <a class="logo" href="index.html"><i>⚡</i>Тяпкин<b>Shop</b></a>
+      <nav id="nav">
+        <a href="index.html" data-p="home">Главная</a>
+        <a href="products.html" data-p="products">Товары</a>
+        <a href="advantages.html" data-p="advantages">Преимущества</a>
+        <a href="about.html" data-p="about">О нас</a>
+      </nav>
+      <div class="ic">
+        <button class="ib" id="th" aria-label="Сменить тему">🌙</button>
+        <button class="ib" id="cartb" aria-label="Корзина">🛒<span class="cnt" id="cc">0</span></button>
+        <button class="ib" id="accb">👤 <span id="accn">Войти</span></button>
+        <button class="ib burger" id="bg" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="w ph">
+      <h1>Каталог товаров</h1>
+      <p>Выбирайте по категории или найдите нужную модель через поиск.</p>
+    </div>
+
+    <section style="padding-top:30px">
+      <div class="w">
+        <div class="bar" id="bar"></div>
+        <div class="grid" id="all"></div>
+        <p id="empty" style="display:none;color:var(--mt);text-align:center;padding:40px">Ничего не найдено. Измените запрос или выберите другую категорию.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="sh">
+          <div>
+            <h2>Отзывы о товарах</h2>
+          </div>
+        </div>
+        <div class="g3" data-rv></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="w">
+      <div class="fg">
+        <div>
+          <a class="logo" href="index.html"><i>⚡</i>Тяпкин<b>Shop</b></a>
+          <p style="margin-top:14px">Современная электроника по честным ценам с официальной гарантией производителей.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="products.html">Товары</a></li>
+            <li><a href="advantages.html">Преимущества</a></li>
+            <li><a href="about.html">О нас</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Покупателям</h4>
+          <ul>
+            <li>Доставка и оплата</li>
+            <li>Гарантия и возврат</li>
+            <li>Рассрочка 0%</li>
+            <li>Сервисный центр</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>✉️ <a href="mailto:alex@gmail.com">alex@gmail.com</a></li>
+            <li>📞 <a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li>📍 Москва, ул. Тверская, д. 12, стр. 1</li>
+            <li>🕘 Ежедневно с 9:00 до 21:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cp">© 2026 ТяпкинShop. Все права защищены.</div>
+    </div>
+  </footer>
+
+  <!-- Личный кабинет -->
+  <div class="ov" id="acc">
+    <div class="md" role="dialog" aria-modal="true">
+      <div id="accbody"></div>
+    </div>
+  </div>
+
+  <!-- Корзина -->
+  <aside class="dr" id="dr">
+    <div class="row" style="justify-content:space-between;align-items:center">
+      <h2 style="font-size:24px">Корзина</h2>
+      <button class="ib" id="drx">✕</button>
+    </div>
+    <div class="body" id="drb"></div>
+    <div id="drf"></div>
+  </aside>
+
+  <!-- Чат -->
+  <div class="chat">
+    <div class="cw" id="cw">
+      <div class="ch">
+        <div>
+          <b>Консультант ТяпкинShop</b>
+          <small>● онлайн, отвечаем сразу</small>
+        </div>
+        <button id="cx" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="ms" id="ms"></div>
+      <div class="qs" id="qs"></div>
+      <form class="cb" id="cf">
+        <input id="ci" placeholder="Напишите сообщение…" autocomplete="off">
+        <button class="btn p" style="padding:10px 16px">➤</button>
+      </form>
+    </div>
+    <button class="cf" id="cfb" aria-label="Открыть чат">💬</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
